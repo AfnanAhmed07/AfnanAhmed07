@@ -41,7 +41,7 @@
 
 ### 📊 GitHub Stats & Activity
 
-[![GitHub Stats](https://github.com/stats-organization/github-stats-extended.git))
+[![GitHub Stats]([![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=AfnanAhmed07)](https://github.com/stats-organization/github-stats-extended))
 [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AfnanAhmed07&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
 
 
