@@ -42,7 +42,6 @@
 ### 📊 GitHub Stats & Activity
 
 [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=AfnanAhmed07)](https://github.com/stats-organization/github-stats-extended)
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=AfnanAhmed07)](https://github.com/stats-organization/github-stats-extended)
 
 
 ---
