@@ -41,7 +41,7 @@
 
 ### 📊 GitHub Stats & Activity
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AfnanAhmed07&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub Stats]([https://github-readme-stats.vercel.app/api?username=AfnanAhmed07&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats](https://github.com/stats-organization/github-stats-extended.git))
 [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AfnanAhmed07&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
 
 
