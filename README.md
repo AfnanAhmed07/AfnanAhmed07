@@ -47,9 +47,7 @@
 ---
 
 ### 🐍 Contribution Snake
-<p align="center">
-  <img src="https://github.com/AfnanAhmed07/AfnanAhmed07/blob/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
-</p>
+![snake](https://raw.githubusercontent.com/AfnanAhmed07/AfnanAhmed07/output/snake.svg)
 
 ---
 
